@@ -12,7 +12,7 @@ GoldX is a local MVP foundation for a gold-backed digital asset platform. Users 
 - npm
 
 ## Run locally
-
+ 
 From the repository root:
 
 ```bash
